@@ -1,0 +1,17 @@
+schema: '2.0'
+stages:
+  check_data:
+    cmd: python check_data.py
+    deps:
+    - path: check_data.py
+      hash: md5
+      md5: 59a2ecd8ad5e2e5f91c8d6b1e6e22922
+      size: 279
+    - path: data/raw/synthetic_tickets_1.csv
+      hash: md5
+      md5: c59532f190e8cba61b601d0631062e4f
+      size: 141
+    - path: data/raw/synthetic_tickets_2.csv
+      hash: md5
+      md5: 7f01b3e4d3cc756545a8c925fb1a91b3
+      size: 149
