@@ -1,5 +1,11 @@
-
 stages:
+  check_data:
+    cmd: python check_data.py
+    deps:
+      - check_data.py
+      - data/raw/synthetic_tickets_1.csv
+      - data/raw/synthetic_tickets_2.csv
+
   prepare:
     cmd: python -m src.prepare
     deps:

@@ -1,0 +1,5 @@
+outs:
+- md5: 7f01b3e4d3cc756545a8c925fb1a91b3
+  size: 149
+  hash: md5
+  path: synthetic_tickets_2.csv
