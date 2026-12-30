@@ -18,6 +18,7 @@ CONFIDENCE_THRESHOLD = 0.60
 async def lifespan(app: FastAPI):
     init_db()
     if os.getenv("TICKETROUTER_TESTING") != "1":
+        if os.getenv("TICKETROUTER_TESTING") != "1":
         app.state.predictor = TicketPredictor()
     yield
 
